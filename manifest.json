@@ -1,0 +1,30 @@
+{
+  "name": "U.M.N. Database — Xenosaga Episode I",
+  "short_name": "U.M.N. DB",
+  "description": "Unus Mundus Network Database — 245 Keywords & 26 Gnosis resmi Xenosaga Episode I: Der Wille zur Macht",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c4d84",
+  "theme_color": "#1c4d84",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
