@@ -8,8 +8,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#1c4d84">
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/png" href="./icons/favicon.png">
-<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <title>U.M.N. — Unus Mundus Network Database (Xenosaga Episode I)</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <style>
@@ -2208,9 +2208,7 @@ renderReader(false);
 
   // Register Service Worker for offline PWA support on GitHub Pages
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
-    });
+    navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
   }
 
   // Native Android Chrome Install Prompt
